@@ -1,73 +1,107 @@
-<h1 align="center">Hi, I'm Ameya 👋</h1>
+# Ameya Panchal
 
-<p align="center">
-  <strong>Computer Science @ Penn State</strong> • Physics minor • AI/ML & security enthusiast
-</p>
+Undergrad at Penn State — CS, Physics, AI, Schreyer Honors '28.  
+Working on **mechanistic interpretability**: reverse-engineering what
+language models compute, and why.
 
-<p align="center">
-  <a href="https://github.com/Ameya-bit">GitHub</a> •
-  <a href="https://www.linkedin.com/in/ameya-bit/">LinkedIn</a> •
-  <a href="mailto:ameyapanchal011@gmail.com">Email</a>
-</p>
+Writeups live at [ameya-bit.github.io](https://ameya-bit.github.io/).
 
----
+<br><br>
 
-## About me
+### Currently
 
-- 🎓 B.S. in Computer Science with a minor in Physics at Penn State (Schreyer Honors, Class of 2028)  
-- 🔬 Undergraduate Research Assistant working on Monte Carlo simulations + AI models for probabilistic forecasting and statistical modeling  
-- 🛠 Part-time Application Specialist at Penn State OPP, maintaining and optimizing software for 10+ campus systems  
-- 🌐 Interested in ML, web application engineering, security, and data-driven problem solving  
+<br>
 
----
+Building **Anthropic's Jacobian lens from scratch** — the method from
+*Verbalizable Representations Form a Global Workspace in Language Models*
+(Gurnee et al., 2026) — in raw PyTorch + HuggingFace, validated against finite
+differences and the logit-lens identity before any reference code is diffed.
+Reference implementations exist; the point is owning the mechanism, because the
+code becomes the probe for what comes next.
 
-## What I’m working on
+<sub>[jacobian-lens-from-scratch](https://github.com/Ameya-bit/jacobian-lens-from-scratch) · in progress, built in the open</sub>
 
-- 🧪 Integrating machine learning into simulation workflows to speed up large‑scale statistical experiments  
-- 🏗 Building internal tools to streamline facility management and reduce manual data entry for campus operations  
-- 🔐 Exploring web application security through hands-on vulnerability and mitigation studies  
-- 📚 Growing skills in production‑grade AI, scalable backends, and secure web systems  
+<br><br><br>
 
----
+### Interpretability
 
-## Featured projects
+<br>
 
-- 🔎 **CanvAI** – Semantic search for course content  
-  - Built the core semantic search platform using **FAISS** and **HuggingFace embeddings** to retrieve Canvas content (notes, grades, assignments) with sub‑second latency across entire courses.  
-  - Designed CSV processing + text extraction for multiple file types and a hybrid search engine with automatic course code detection and multi-layered caching.  
+**[Every Method Has a Blind Spot: Reading GPT-2's IOI Circuit Three Ways](https://ameya-bit.github.io/posts/ioi-circuit/index.html)**  
+<sub>Jul 2026</sub>
 
-- 🛡 **Web Vulnerabilities Study** – Practical security research  
-  - 30‑day self-directed study of 7 common web vulnerabilities (XSS, CSRF, SQLi, IDOR, OAuth issues, open redirects, sensitive data exposure), documenting 25+ potential attack vectors.  
-  - Implemented 30+ generalized defensive code examples in **Rust, Python, PowerShell, PL/pgSQL** and organized best‑practice modules used by 20+ peers.  
+Direct logit attribution finds the name-mover heads, activation patching finds
+what feeds them, path patching finds the wire between — and each method is blind
+to exactly what the next one reveals. A replication of Wang et al. framed as a
+comparison of what the three techniques can and can't see, with DLA, activation
+patching, and path patching hand-implemented before reaching for library helpers.
 
-> More projects on: [github.com/Ameya-bit?tab=repositories](https://github.com/Ameya-bit?tab=repositories)
+<sub>[Code](https://github.com/Ameya-bit/IOI)</sub>
 
----
+<br><br>
 
-## Tech stack
+**[An Induction Head in Disguise: Chasing Grammar in a Character-Level Transformer](https://ameya-bit.github.io/posts/induction-head/index.html)**  
+<sub>Jul 2026</sub>
 
-**Languages**
+Trained a 6-block character-level transformer, isolated a copying head (B5H0)
+via OV-circuit eigenvalues and copying scores, and killed two of my own
+hypotheses — quotation and parenthesis grammar — with targeted QK
+attention-pattern controls. The result: the OV circuit encodes bracket
+completion while the QK circuit stays blind to bracket structure. A half-built
+mechanism the model never learned to route.
 
-- Python · Java · JavaScript · SQL · HTML/CSS  
+<sub>[Code](https://github.com/Ameya-bit/QuotesByNiche)</sub>
 
-**Frameworks & Libraries**
+<br><br><br>
 
-- React.js · Flask · TensorFlow · Scikit-learn · Pandas  
+### Physics research
 
-**Concepts & Domains**
+<br>
 
-- Machine learning & data analysis  
-- Monte Carlo simulations & probabilistic modeling  
-- Web application engineering & security  
+**Monte Carlo Radiative Transfer — Neutron-Star Pulse Profiles**  
+<sub>Penn State Multi-Campus REU · advised by Prof. Asif ud-Doula · Oct 2025 – present</sub>
 
-**Tools**
+A two-stage pipeline — a Monte Carlo scattering atmosphere feeding a
+general-relativistic pulse-profile model with Schwarzschild light-bending and
+Doppler effects — built to quantify the systematic error introduced by the
+isotropic-emission assumption in neutron-star mass–radius measurements.
+Validated against Chandrasekhar's exact H-function (reduced χ² = 0.70) and
+published reference waveforms (0.11% peak error). First-author paper in
+preparation.
 
-- Git · GitHub · VS Code  
+<sub>[Code](https://github.com/Ameya-bit/mc-radiative-transfer) · [Project writeup](https://sites.psu.edu/mcreu/2026/07/21/where-the-error-hides-how-a-common-assumption-biases-pulse-fraction-for-neutron-stars/)</sub>
 
----
+<br><br><br>
 
-## Connect
+### Also
 
-- 💼 LinkedIn: [linkedin.com/in/ameya-bit](https://www.linkedin.com/in/ameya-bit/)  
-- 📫 Email: [ameyapanchal011@gmail.com](mailto:ameyapanchal011@gmail.com)  
-- 🌱 Open to Summer 2026 internship opportunities in AI, backend, or security-focused engineering roles  
+<br>
+
+**[CanvAI](https://github.com/OBress/CanvAI)** — semantic retrieval over Canvas
+LMS content; HuggingFace embeddings indexed in FAISS. PSU Hackathon, 2025.
+
+<br>
+
+**[Web vulnerabilities study](https://github.com/Ameya-bit/vulnerabilties_study)** — seven common
+vulnerability classes, with defensive implementations across Rust, Python,
+PowerShell, and PL/pgSQL.
+
+<br>
+
+**Application Specialist** (part-time) — Penn State Office of the Physical
+Plant, with the Nittany AI Advance.
+
+<br><br><br>
+
+### Stack
+
+<br>
+
+Python · PyTorch · HuggingFace Transformers · TransformerLens · NumPy ·
+scikit-learn · Git
+
+<sub>Secondary: Java · JavaScript / React · SQL · Flask</sub>
+
+<br><br><br>
+
+<sub>[Website](https://ameya-bit.github.io/) · [LinkedIn](https://www.linkedin.com/in/ameya-bit/) · [X](https://x.com/YOUR_HANDLE) · [Email](mailto:ameyapanchal011@gmail.com)</sub>
